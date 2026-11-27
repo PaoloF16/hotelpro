@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
+
+.bg-grid-navy {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.hero-radial-glow {
+  background: radial-gradient(
+    ellipse 65% 50% at 50% 0%,
+    rgba(88, 86, 232, 0.16),
+    transparent 70%
+  );
+}
+
+.teal-radial-glow {
+  background: radial-gradient(
+    ellipse 65% 50% at 50% 0%,
+    rgba(45, 136, 158, 0.18),
+    transparent 70%
+  );
+}
